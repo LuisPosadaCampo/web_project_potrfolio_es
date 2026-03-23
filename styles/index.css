@@ -1,0 +1,226 @@
+@font-face {
+  font-family: "Archivo Black";
+  src:
+    url("../fonts/ArchivoBlack-Regular.woff2") format("woff2"),
+    url("../fonts/ArchivoBlack-Regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Open Sans";
+  src:
+    url("../fonts/OpenSans-Regular.woff2") format("woff2"),
+    url("../fonts/OpenSans-Regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Open Sans";
+  src:
+    url("../fonts/OpenSans-Bold.woff2") format("woff2"),
+    url("../fonts/OpenSans-Bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #000;
+  color: #fff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.page {
+  font-family: "Open Sans", Arial, sans-serif;
+  max-width: 1440px;
+  margin: 0 auto;
+  min-width: 320px;
+  position: relative;
+  overflow: hidden;
+
+  background-image:
+    radial-gradient(
+      circle at calc(50% - 400px) 200px,
+      rgba(109, 109, 255, 0.2) 0%,
+      transparent 45%
+    ),
+    radial-gradient(
+      circle at calc(50% + 400px) 600px,
+      rgba(0, 255, 123, 0.15) 0%,
+      transparent 40%
+    );
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Archivo Black", sans-serif;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 80px;
+}
+
+.header__menu {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.header__link {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 600;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.header__link:hover {
+  color: #6d6dff;
+}
+
+.profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.profile__title {
+  font-size: 54px;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.profile__subtitle {
+  font-size: 20px;
+  color: #6d6dff;
+  margin-bottom: 40px;
+}
+
+.profile__image {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.portfolio {
+  padding: 80px 80px;
+}
+
+.portfolio__title {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.portfolio__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+  list-style: none;
+  padding: 0;
+}
+
+.card {
+  background: #121212;
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  transition: transform 0.3s ease;
+  border: 1px solid #222;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card__image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+}
+
+.card__overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 60%;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.9));
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 20px;
+}
+
+.card__name {
+  font-family: "Archivo Black", sans-serif;
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.card__description {
+  font-size: 14px;
+  color: #ccc;
+  margin: 0;
+}
+
+.footer {
+  padding: 80px;
+  text-align: center;
+  border-top: 1px solid #222;
+}
+
+.footer__copyright {
+  font-size: 14px;
+  color: #666;
+}
+
+@media screen and (max-width: 1023px) {
+  .header {
+    padding: 30px 40px;
+  }
+  .portfolio {
+    padding: 60px 40px;
+  }
+  .profile__title {
+    font-size: 42px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .header {
+    padding: 20px;
+  }
+  .header__menu {
+    gap: 15px;
+  }
+  .profile__title {
+    font-size: 32px;
+  }
+  .portfolio {
+    padding: 40px 20px;
+  }
+  .profile__image {
+    width: 100%;
+    height: 280px;
+  }
+}
