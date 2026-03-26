@@ -19,7 +19,7 @@ Este es mi proyecto de portafolio personal que estoy armando como parte del boot
 ## Link del proyecto
 
 Puedes ver cómo quedó mi página aquí:
-(https://LuisPosadaCampo.github.io/web_project_potrfolio_es/)
+https://LuisPosadaCampo.github.io/web_project_potrfolio_es/
 
 ---
 
