@@ -21,29 +21,111 @@
 
       <main class="content">
         <section id="about" class="profile">
-          <h1 class="profile__title">Luis Posada</h1>
-          <p class="profile__subtitle">Desarrollador Frontend en Formación</p>
-          <p class="profile__text">
-            Especializado en HTML5, CSS3 y metodologías modernas como BEM.
-          </p>
+          <div class="profile__info">
+            <h1 class="profile__title">LUIS POSADA</h1>
+            <p class="profile__subtitle">Desarrollador Frontend en Formación</p>
+            <p class="profile__description">
+              Desarrollador web junior con experiencia práctica creando
+              interfaces limpias y responsivas. Especializado en HTML5, CSS3 y
+              metodologías modernas como BEM. Motivado por seguir aprendiendo y
+              aportar soluciones creativas.
+            </p>
+            <div class="profile__links">
+              <a href="#" class="profile__link">Descargar CV</a>
+              <a
+                href="https://github.com/LuisPosadaCampo"
+                class="profile__link"
+                target="_blank"
+                >Enlace a GitHub</a
+              >
+              <a href="#contact" class="profile__link">Hablemos</a>
+            </div>
+          </div>
+          <img
+            src="./images/perfil.jpg"
+            alt="Luis Posada"
+            class="profile__image"
+          />
+        </section>
+
+        <section class="skills">
+          <h2 class="skills__title">Habilidades y herramientas</h2>
+          <ul class="skills__list">
+            <li class="skills__item">
+              <img src="./images/HTML5.png" alt="HTML5" class="skills__icon" />
+            </li>
+            <li class="skills__item">
+              <img src="./images/CSS.png" alt="CSS3" class="skills__icon" />
+            </li>
+            <li class="skills__item">
+              <img
+                src="./images/Javascript.png"
+                alt="JavaScript"
+                class="skills__icon"
+              />
+            </li>
+            <li class="skills__item">
+              <img src="./images/Git.png" alt="Git" class="skills__icon" />
+            </li>
+            <li class="skills__item">
+              <img
+                src="./images/GitHub.png"
+                alt="GitHub"
+                class="skills__icon"
+              />
+            </li>
+          </ul>
         </section>
 
         <section id="projects" class="portfolio">
-          <h2 class="portfolio__title">Proyectos Destacados</h2>
+          <h2 class="portfolio__title">Proyectos destacados</h2>
           <ul class="portfolio__list">
             <li class="portfolio__item">
               <article class="card">
-                <h3 class="card__title">Proyecto Cafetería</h3>
-                <p class="card__description">
-                  Desarrollo de landing page con Flexbox y CSS Grid.
-                </p>
+                <div class="card__image-container">
+                  <img
+                    src="./images/Proyecto-1.jpg"
+                    alt="Proyecto Cafetería"
+                    class="card__image"
+                  />
+                </div>
+                <div class="card__content">
+                  <h3 class="card__name">Página web de una cafetería</h3>
+                  <p class="card__description">
+                    Desarrollo de una landing page responsiva para una cafetería
+                    siguiendo un brief de diseño. Incluye estructura semántica y
+                    maquetación con Flexbox.
+                  </p>
+                  <div class="card__links">
+                    <a href="#" class="card__link">Demo en vivo</a>
+                    <a href="#" class="card__link">GitHub</a>
+                  </div>
+                </div>
               </article>
             </li>
           </ul>
         </section>
       </main>
 
-      <footer class="footer">
+      <footer id="contact" class="footer">
+        <h2 class="footer__title">Contacto</h2>
+        <a href="mailto:Cposada10@outlook.com" class="footer__email"
+          >Cposada10@outlook.com</a
+        >
+        <div class="footer__social">
+          <a href="#" class="footer__social-link"
+            ><img src="./images/Linkedin.png" alt="LinkedIn"
+          /></a>
+          <a href="#" class="footer__social-link"
+            ><img src="./images/Facebook.png" alt="Facebook"
+          /></a>
+          <a href="#" class="footer__social-link"
+            ><img src="./images/Instagram.png" alt="Instagram"
+          /></a>
+          <a href="#" class="footer__social-link"
+            ><img src="./images/X.png" alt="X"
+          /></a>
+        </div>
         <p class="footer__copyright">&copy; 2026 Luis Posada</p>
       </footer>
     </div>
